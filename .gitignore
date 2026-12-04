@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Secrets
 .env
 .env.*
@@ -7,6 +8,11 @@
 !**/.env.example
 
 # Python
+=======
+.env
+.env.*
+!.env.example
+>>>>>>> origin/main
 .venv/
 venv/
 __pycache__/
@@ -14,6 +20,7 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+<<<<<<< HEAD
 
 # Local databases and data
 *.db
@@ -32,3 +39,10 @@ dist/
 .vscode/
 **/.git/
 /voterguard/
+=======
+data/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+>>>>>>> origin/main
