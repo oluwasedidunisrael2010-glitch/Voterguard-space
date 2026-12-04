@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and data
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Editors and Git
+.vscode/
+**/.git/
+/voterguard/
